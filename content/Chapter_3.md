@@ -10,7 +10,7 @@ kernelspec:
 
 ## Moiré patroon en 2 lagen grafeen 
 
-```{anywidget} widgets/moiree-test.mjs
+```{anywidget} widgets/moiree-lines.mjs
 {
   "offset": 0
   "extraSpacing": 1

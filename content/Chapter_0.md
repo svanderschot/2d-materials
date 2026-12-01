@@ -39,13 +39,7 @@ $$ E_f = \frac{h \cdot c}{\lambda}$$
 - $c$: De lichtsnelheid. Te vinden in BINAS tabel 7. Altijd gelijk aan $3 \cdot 10^{8}\;\mathrm{m/s}$
 - $\lambda$: De golflengte van het licht *in m*
 ```
-
-
-### Emissie van overspringen elektron verschillende banen 
-We kunnen met het **bohr atoommodel** veel kenmerken van een atoom verklaren. Een belangrijke eigenschap van het model is dat elektronen zich alleen in bepaalde banen bevinden. Wanneer een elektron zich in een hogere baan dan nodig bevindt, noemen we dat elektron **geëxciteerd** of **aangeslagen**.
-
-Wanneer dat elektron weer beweegt naar een lagere baan, noemen we dat **terugvallen**. Omdat het minder energie kost voor het elektron om zich in een lagere baan te bevinden, levert het terugvallen energie op. 
-
+### Energieniveaus
 De energie van een elektron in een bepaalde baan (schil) kan berekend worden met de formule van Bohr:
 ```{math}
 :label: eq_Bohr
@@ -66,9 +60,25 @@ E_n = \frac{-13.6\;\mathrm{eV}}{n^2}
 :icon: false
 In de formule hierboven staat er een min voor de formule. De energie van een elektron in een schil wordt gezien als negatief. In andere woorden: een atoom is voor een elektron een **energieput**. Hoe dichter de elektron bij de atoom kern, hoe lager de energie.
 
-Een elektron kan ook ontsnappen uit de put. Dit heet **ionisatie** en gebeurt als de elektron meer energie extra heeft dan 13.6 eV ten opzichte van de grondtoetstand (bij n=1)
 ```
 
+```{figure} figures/foton_energieniveaus_H_atoom.png
+:label: fig_eniveaus_h_atoom
+:width: 50%
+:align: left
+
+Verschillende energieniveaus die elektronen rond een waterstofatoom kunnen hebben \
+Gebruikt met toestemming uit [Foton](https://natuurkundeuitgelegd.nl/foton.php) 
+```
+
+
+### Emissie van overspringen elektron verschillende banen 
+We kunnen met het **bohr atoommodel** veel kenmerken van een atoom verklaren. Een belangrijke eigenschap van het model is dat elektronen zich alleen in bepaalde banen bevinden. Wanneer een elektron zich in een hogere baan dan nodig bevindt, noemen we dat elektron **geëxciteerd** of **aangeslagen**.
+
+Wanneer dat elektron weer beweegt naar een lagere baan, noemen we dat **terugvallen**. Omdat het minder energie kost voor het elektron om zich in een lagere baan te bevinden, levert het terugvallen energie op.
+
+
+Een elektron kan ook ontsnappen uit de put. Dit heet **ionisatie** en gebeurt als de elektron meer energie extra heeft dan 13.6 eV ten opzichte van de grondtoetstand (bij n=1)
 
 ```{figure} https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bohr_atom_model.svg/1280px-Bohr_atom_model.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 :label: fig_foton
@@ -100,9 +110,6 @@ Nu gebruiken we {eq}`eq_E_foton` en stellen we $\Delta E$ gelijk aan $E_f$
 
 $$ E_f = h \cdot f $$
 $$ f=\frac{E_f}{h} = \frac{\Delta E}{h} = \frac{19.36\cdot 10^{-19}}{6.62607015 \cdot 10^{-34}}$$
-
-
-
 
 ```
 
