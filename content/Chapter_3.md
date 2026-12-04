@@ -17,6 +17,9 @@ kernelspec:
 }
 ```
 
+```{anywidget} widgets/moiree-graphite.mjs
+```
+
 ## Extra: Moire patroon in geluid, fotografie, geldbiljetten? 
 
 ## Practicum Grafeen maken 
