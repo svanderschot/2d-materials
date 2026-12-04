@@ -3,7 +3,7 @@ function render({ model, el }) {
   const WIDTH = 540;
   const HEIGHT = 320;
   const BOND_LENGTH = 10;
-  const CELL_RANGE = 10;
+  const CELL_RANGE = 20;
   const DEFAULT_ANGLE = 0;
   const MIN_ANGLE = 0;
   const MAX_ANGLE = 10;
@@ -27,8 +27,11 @@ function render({ model, el }) {
     const latticeX = Math.sqrt(3) * BOND_LENGTH;
     const latticeY = 1.5 * BOND_LENGTH;
 
-    for (let q = -CELL_RANGE; q <= CELL_RANGE; q += 1) {
-      for (let r = -CELL_RANGE; r <= CELL_RANGE; r += 1) {
+    for (let r = -CELL_RANGE; r <= CELL_RANGE; r += 1) {
+      const qStart = -CELL_RANGE - Math.ceil(r / 2);
+      const qEnd = qStart + 2 * CELL_RANGE + Math.abs(r % 2);
+
+      for (let q = qStart; q <= qEnd; q += 1) {
         const x = q * latticeX + r * latticeX / 2;
         const y = r * latticeY;
         points.push({ x, y }, { x, y: y + BOND_LENGTH });
@@ -57,7 +60,7 @@ function render({ model, el }) {
           line.setAttribute("x2", String(other.x - centerX + WIDTH / 2));
           line.setAttribute("y2", String(other.y - centerY + HEIGHT / 2));
           line.setAttribute("stroke", color);
-          line.setAttribute("stroke-width", "1.5");
+          line.setAttribute("stroke-width", "1");
           lines.appendChild(line);
         }
       }
@@ -69,7 +72,7 @@ function render({ model, el }) {
       const circle = document.createElementNS(SVG_NS, "circle");
       circle.setAttribute("cx", String(x - centerX + WIDTH / 2));
       circle.setAttribute("cy", String(y - centerY + HEIGHT / 2));
-      circle.setAttribute("r", "3");
+      circle.setAttribute("r", "1.5");
       circle.setAttribute("fill", color);
       group.appendChild(circle);
     });
