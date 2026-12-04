@@ -24,6 +24,14 @@ Gebruikt met toestemming uit [Foton H12](https://natuurkundeuitgelegd.nl/foton.p
 uitsluitingsprincipe pauli 
 
 ## Geleider of isolator 
+## Band Gap
+```{figure} figures/placeh_geleider_band.jpeg
+:label: fig-geleider_band
+:width: 50%
+:align: left
+
+Paceholder. De bandenstructuur van een geleider, isolator en halfgeleider. Bij de geleider is de valentieband nog niet vol en kunnen electronen makkelijk overspringen. Bij de isolador en halfgeleider is de valentieband wel vol. Bij een halfgeleider is de 'bandgap' klein genoeg zodat elektronen in bepaalde omstandigheden daar wél naar kunnen overspringen.
+```
 
 ## Bonus: Koppeling werking transistor 
 

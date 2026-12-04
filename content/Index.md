@@ -26,9 +26,10 @@ Onder begeleiding van:
 - *Rutger Ockhorst*
 - *Prof.dr. S.C. Conesa Boj*
 
+Deze module is ontwikkeld als onderdeel van het vak SL4400 Bètatechnische Onderwijsinnovatie
+Ten behoeve van de master Science Education and Communication aan de TU Delft
+
 ![](figures/cover.png)
 
 +++
 
-Deze module is ontwikkeld als onderdeel van het vak SL4400 Bètatechnische Onderwijsinnovatie
-Ten behoeve van de master Science Education and Communication aan de TU Delft
