@@ -8,6 +8,16 @@ kernelspec:
 ## Bandenstructuur
 Elektronen in de buitenste schil van atomen gedragen zich vergelijkbaar als die rond waterstofatomen. kunnen alleen specifieke niveaus van energie hebben. Zie [](#Energieniveaus). Wanneer je een aantal losse deeltjes bij elkaar hebt (bijvoorbeeld in een gas) ziet dat eruit zoals in [](#fig-banden-los-gezamelijk) (links). Zodra de atomen dicht bij elkaar komen, beïnvloeden de elektronen elkaar meer waardoor de energieniveaus veranderen. Als je ook nog heel veel atomen bij elkaar hebt zoals in een **metaalrooster**, verandert het energieschema in een **bandenstructuur**. Banden zijn gebieden waarin elk energieniveau mogelijk is.
 
+```{note} Extra: Hoe beinvloeden elektronen elkaar?
+:class: dropdown
+:open: false
+
+Volgens het **uitsluitingsprincipe van Pauli** kunnen deeltjes zoals elektronen zich niet in dezelfde kwantum toetstand bevinden. Dit zie je bijvoorbeeld in het bohr atoom model. Hier vullen de schillen rondom het model zich van de binnenste schillen (de laagste energietoestand) naar buiten. De elektronen kunnen zich niet allemaal in de binnenste schil zitten omdat daar als het ware 'geen plek' meer is.
+
+
+
+```
+
 ## Band Gap
 
 
