@@ -4,6 +4,9 @@ kernelspec:
   display_name: 'Python 3'
 ---
 # Kristal structuur 3D en 2D 
+## Inleiding
+Diamant en grafeen bestaan uit dezelfde koolstofatomen. Je zou daarom misschien verwachten dat ze de zelfde **soortelijke weerstand** hebben. 
+
 ## Verschil in materiaal eigenschappen grafiet en grafeen (3D structuur) 
 
 ## Structuur grafeen (2D structuur) 

@@ -52,5 +52,59 @@ Paceholder. De bandenstructuur van een geleider, isolator en halfgeleider. Bij d
 
 ## Bonus: Koppeling werking transistor 
 
-# Bonus: Examenvraag
-https://natuurkundeuitgelegd.nl/examenopgaven.php?examenopgave=zonnepanelen
+# Examenvraag
+````{exercise}
+:label: ex_zonnepaneel
+**Zonnepanelen**\
+*afgeleid uit eindexamen vwo 2021, 1e tijdvak, opgave 4*
+
+Zonnepanelen bestaan uit zonnecellen. Een zonnecel is gemaakt van een zogenaamd halfgeleidermateriaal. Ineen halfgeleider kan een elektron slechts in banden van zeer dicht bij
+elkaar gelegen energieniveaus bestaan. Twee van zulke banden zijn de valentieband en de geleidingsband. Daartussen zit bij een halfgeleider een energiesprong, de zogeheten bandgap (zie figuur 4). In de grondtoestand is de valentieband volledig bezet met elektronen. De
+geleidingsband is dan nog niet met elektronen bezet.
+
+```{figure} figures/ex_zonnecel.png
+:label: fig_zonnecel
+:width: 50%
+:align: left
+```
+
+Een foton kan één elektron vrijmaken uit het atoomrooster. Dit gebeurt
+alleen als de energie van dat foton groot genoeg is (groter dan de
+bandgap). Het elektron gaat dan van een energieniveau in de
+valentieband naar een energieniveau in de geleidingsband. Als er
+elektronen in de geleidingsband zitten, wordt het materiaal geleidend en
+kan er een stroom gaan lopen.
+
+Femke merkt op dat het bovenstaande proces lijkt op het foto-elektrisch
+effect.
+
+a) (2p) Geef een overeenkomst en een verschil tussen het bovenstaande proces
+en het foto-elektrisch effect.
+
+Femke en Lotta gebruiken een zonnecel gemaakt van silicium. De bandgap van silicium is 1.10 eV. Een bepaald foton brengt een elektron in de geleidingsband van deze zonnecel.
+
+b) (3p) Bereken wat de golflengte van dit foton maximaal kan zijn.
+
+````
+
+```{solution} ex_zonnepaneel
+:class: dropdown
+
+a)
+voorbeeld van een antwoord:
+- In beide gevallen maakt één foton één elektron los.
+- Bij een halfgeleider blijft het elektron op het moment van losmaken in het materiaal; bij het foto-elektrisch effect verlaat het elektron het materiaal.
+
+b)
+voorbeeld van een bepaling:
+De waarde van de bandgap van silicium is 1,10 eV.
+Dit is gelijk aan de (minimale) energie van het foton.
+
+Er geldt: $E_f=\frac{hc}{\lambda}$
+Invullen geeft:
+
+$$ 1.10\cdot 1.6022\cdot 10^{-19}= \frac{6.626\cdot 10^{-34}\cdot 2.998 \cdot 10^8}{\lambda}$$
+
+Dit geeft als maximale golflengte $\lambda = 1.13 \cdot 10^{-6}$
+
+```
