@@ -101,10 +101,11 @@ De waarde van de bandgap van silicium is 1,10 eV.
 Dit is gelijk aan de (minimale) energie van het foton.
 
 Er geldt: $E_f=\frac{hc}{\lambda}$
+
 Invullen geeft:
 
 $$ 1.10\cdot 1.6022\cdot 10^{-19}= \frac{6.626\cdot 10^{-34}\cdot 2.998 \cdot 10^8}{\lambda}$$
 
-Dit geeft als maximale golflengte $\lambda = 1.13 \cdot 10^{-6}$
+Dit geeft als maximale golflengte $\lambda_{max} = 1.13 \cdot 10^{-6}$m
 
 ```

@@ -22,7 +22,7 @@ E_f = h \cdot f
 :open: false
 :icon: false
 - $E_f$: De energie van de foton. Eenheid: J of eV
-- $h$: De constante van planck. Te vinden in BINAS tabel 7. Altijd gelijk aan $h=6,62607015 \cdot 10^{-34}\;\mathrm{Js}$
+- $h$: De constante van planck. Te vinden in BINAS tabel 7. Altijd gelijk aan $h=6,63 \cdot 10^{-34}\;\mathrm{Js}$
 - $f$: De frequentie van het foton.
 ```
 
@@ -35,8 +35,8 @@ $$ E_f = \frac{h \cdot c}{\lambda}$$
 :open: false
 :icon: false
 - $E_f$: De energie van de foton in *J of eV*
-- $h$: De constante van planck. Te vinden in BINAS tabel 7. Altijd gelijk aan $h=6,62607015 \cdot 10^{-34}\;\mathrm{Js}$
-- $c$: De lichtsnelheid. Te vinden in BINAS tabel 7. Altijd gelijk aan $3 \cdot 10^{8}\;\mathrm{m/s}$
+- $h$: De constante van planck. Te vinden in BINAS tabel 7. Altijd gelijk aan $h=6,63 \cdot 10^{-34}\;\mathrm{Js}$
+- $c$: De lichtsnelheid (in vacuum). Te vinden in BINAS tabel 7. Altijd gelijk aan $3,00 \cdot 10^{8}\;\mathrm{m/s}$
 - $\lambda$: De golflengte van het licht *in m*
 ```
 ### Energieniveaus
@@ -100,7 +100,7 @@ Een elektron valt terug vanuit baan $n=3$ naar $n=1$. Bereken de frequentie van 
 
 We gebruiken hiervoor vergelijking {eq}`eq_Bohr` en {eq}`eq_E_foton`
 
-$$ \Delta E = E_3 - E_1 = \frac{-13.6}{3^2} - \frac{13.6}{1^2} = 12.1 eV$$
+$$ E_f = \Delta E = E_3 - E_1 = \frac{-13.6}{3^2} - \frac{13.6}{1^2} = 12.1 eV$$
 
 Uit binas vinden we dat $1eV = 1.60217634\cdot 10^{-19} J$
 
@@ -109,12 +109,12 @@ Dus $\Delta E=12.1 \cdot 1.60217634\cdot 10^{-19} =19.36\cdot 10^{-19} J$
 Nu gebruiken we {eq}`eq_E_foton` en stellen we $\Delta E$ gelijk aan $E_f$
 
 $$ E_f = h \cdot f $$
-$$ f=\frac{E_f}{h} = \frac{\Delta E}{h} = \frac{19.36\cdot 10^{-19}}{6.62607015 \cdot 10^{-34}}$$
+$$ f=\frac{E_f}{h} = \frac{\Delta E}{h} = \frac{19.36\cdot 10^{-19}}{6.63 \cdot 10^{-34}} = 2.92 \cdot 10^{15} Hz$$
 
 ```
 
 
-## Electrische en magnetische velden
+## Elektrische en magnetische velden
 ### Versnellen elektron in elektrisch veld
 
 Wanneer je een **elektron** 'plaatst' tussen 2 **geladen platen** stoot de negatieve plaat het elektron af, en trekt de positieve plaat het elektron juist aan. Hierdoor gaat het elektron **versnellen** in de richting van de positieve plaat. Zie In {numref}`Afbeelding {number} <fig_Eveld>` hieronder.
