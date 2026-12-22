@@ -29,7 +29,7 @@ Hieronder is een
 ````{exercise}
 :label: ex_mc_diamant
 
-**Bekijk de afbeelding hierboven. Hoeveel verbindingen hebben koolstof atomen hier (maximaal)**
+**Gebruik de (interactieve) afbeelding van koolstof atomen in diamant hierboven. Hoeveel verbindingen heeft een koolstof atomen hier (maximaal)**
 ```{anywidget} widgets/multiple-choice.mjs
 {
   "question": "",
@@ -47,7 +47,7 @@ Koolstof atomen in een atoomstructuur van diamant hebben allemaal **4 covalente 
 
 ## Structuur grafeen (2D structuur) 
 ```{figure} image-1.png
-:label: fig_foton
+:label: fig_struc_graf
 :width: 50%
 :align: left
 
@@ -57,7 +57,7 @@ Placeholder - Graphene structuur - By AlexanderAlUS - CC BY-SA
 ````{exercise}
 :label: ex_mc_graphene
 
-**Bekijk de afbeelding hierboven. Hoeveel verbindingen hebben koolstof atomen hier (maximaal)**
+**Gebruik de (interactieve) afbeelding van de structuur van grafeen hierboven. Hoeveel verbindingen heeft elk koolstof atoom in zo'n rooster (maximaal)**
 ```{anywidget} widgets/multiple-choice.mjs
 {
   "question": "",

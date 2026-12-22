@@ -26,28 +26,29 @@ Zie phet ...
 ## Band Gap
 Wanneer we een stof hebben in een atoomrooster (zoals grafeen of grafiet) hebben we dus te maken met een **bandenstructuur** waar elektronen zich in kunnen bevinden. Bij welke energieën wel en niet een energieband zit, hangt af van het soort atoom, en de positie van de atomen in het **atoomrooster**. Meestal ontstaan er in een rooster meerdere banden. Daar tussenin zit een 'gap' (gat). Elektronen in het rooster kunnen niet een energie aannemen op de energie bij dat gat. De band met de laagste energie noemen we de **valentieband** en de band daarboven de **geleidingsband**. De afstand tussen de valentieband en de geleidingsband noemen we de **band gap**.
 
-Zie in figuur [](#fig-banden-los-gezamelijk) een voorbeeld. Links de energieniveaus die elektronen rond losse atomen kunnen hebben. Wanneer er veel losse atomen samen in een rooster zitten krijg je de **bandenstructuur** rechts.
+Zie in figuur [](#fig-banden-los-gezamelijk) een voorbeeld. Links de energieniveaus die elektronen rond losse atomen kunnen hebben. Dit lijkt op de energieniveaus bij een waterstofatoom. Als je deze atomen dicht bij elkaar plaatst 'splitsen'  de mogelijke energieniveaus op door de interactie tussen de elektronen. Wanneer er heel veel losse atomen samen in een rooster zitten krijg je de **bandenstructuur** rechts.
 
-```{figure} figures/foton_band_gap.png
+```{figure} figures/banden_inksc.png
 :label: fig-banden-los-gezamelijk
-:width: 50%
+:width: 80%
 :align: left
 
 Verschillende energieniveaus die elektronen rond een waterstofatoom kunnen hebben. Je ziet daarin de losse mogelijke energieniveaus zoals bij een elektron in een energieput of de energieniveaus bij een [waterstof atoom](#fig_eniveaus_h_atoom). Bij veel gezamenlijke atomen in een rooster ontstaat er een structuur van banden met daartussen een band gap. \
-Gebruikt met toestemming uit [Foton H12](https://natuurkundeuitgelegd.nl/foton.php) 
+Geinspireerd door afbeelding uit [Foton H12](https://natuurkundeuitgelegd.nl/foton.php) 
 ```
 
 ## Het vullen van de band 
 uitsluitingsprincipe pauli 
 
-## Geleider of isolator 
-## Band Gap
-```{figure} figures/placeh_geleider_band.jpeg
+## Geleider of isolator
+Je hebt waarschijnlijk geleerd dat electrische **isolatoren** slecht electriciteit geleiden omdat in die stoffen geen vrije elektronen zitten. Ook zijn metalen goede isolatoren omdat er juist wel vrije elektronen zijn als atomen in een metaalrooster zitten. Wat maakt het dat elektronen in een rooster soms vrij zijn en soms juist niet?
+
+```{figure} figures/fig_gel_is_half-banden.png
 :label: fig-geleider_band
-:width: 50%
+:width: 75%
 :align: left
 
-Paceholder. De bandenstructuur van een geleider, isolator en halfgeleider. Bij de geleider is de valentieband nog niet vol en kunnen electronen makkelijk overspringen. Bij de isolador en halfgeleider is de valentieband wel vol. Bij een halfgeleider is de 'bandgap' klein genoeg zodat elektronen in bepaalde omstandigheden daar wél naar kunnen overspringen.
+De bandenstructuur van een geleider, isolator en halfgeleider. Bij de geleider is de valentieband nog niet vol en kunnen electronen makkelijk overspringen naar een andere plek. Bij de isolador en halfgeleider is de valentieband wel vol. Bij een halfgeleider is de 'bandgap' klein genoeg zodat elektronen in bepaalde omstandigheden daar wél naar kunnen overspringen.
 ```
 
 ## Bonus: Koppeling werking transistor 
@@ -58,7 +59,7 @@ Paceholder. De bandenstructuur van een geleider, isolator en halfgeleider. Bij d
 **Zonnepanelen**\
 *afgeleid uit eindexamen vwo 2021, 1e tijdvak, opgave 4*
 
-Zonnepanelen bestaan uit zonnecellen. Een zonnecel is gemaakt van een zogenaamd halfgeleidermateriaal. Ineen halfgeleider kan een elektron slechts in banden van zeer dicht bij
+Zonnepanelen bestaan uit zonnecellen. Een zonnecel is gemaakt van een zogenaamd halfgeleidermateriaal. In een halfgeleider kan een elektron slechts in banden van zeer dicht bij
 elkaar gelegen energieniveaus bestaan. Twee van zulke banden zijn de valentieband en de geleidingsband. Daartussen zit bij een halfgeleider een energiesprong, de zogeheten bandgap (zie figuur 4). In de grondtoestand is de valentieband volledig bezet met elektronen. De
 geleidingsband is dan nog niet met elektronen bezet.
 
