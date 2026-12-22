@@ -15,7 +15,7 @@ function render({ model, el }) {
   const HEIGHT = 390;
   const CENTER_X = WIDTH / 2;
   const CENTER_Y = HEIGHT / 2;
-  const SCALE = 145;
+  const SCALE = 200;
   const DEFAULT_AZIMUTH = 35;
   const DEFAULT_ELEVATION = 25;
 

@@ -20,7 +20,7 @@ Gabriel Hildebrand, Publiek Domein, via Wikimedia Commons
 ````
 
 ````{exercise}
-:label: ex_mc_foton
+:label: ex_mc_plakband
 
 **Waarom is het mogelijk om grafiet uit elkaar te trekken met plakband**
 ```{anywidget} widgets/multiple-choice.mjs
@@ -31,7 +31,7 @@ Gabriel Hildebrand, Publiek Domein, via Wikimedia Commons
 }
 ```
 ````
-```{solution} ex_mc_foton
+```{solution} ex_mc_plakband
 :class: dropdown
 De belangrijkste reden dat grafiet uit elkaar te trekken is met plakband, is omdat de atomen in de laagjes grafeen sterk met elkaar verbonden zijn (met een covalente binding). De binding tussen die laagjes is weer niet zo sterk (vanderwaals binding)
 ```
