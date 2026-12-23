@@ -7,18 +7,22 @@ no-update-date: true
 
 ::::{div}
 
-# Made available by:
+# Mogelijk gemaakt door:
 
 ```{image} https://jupyterbook.org/en/stable/_images/logo-square.svg
 :width: 50px
 :align: left
 ```
 
-Want your own project? Visit our [starterkit](https://github.com/TUD-JB-OS/starterkit)
+Op basis van de TUD JB [starterkit](https://github.com/TUD-JB-OS/starterkit)
 ::::
 
 
 ::::{div}
+Sjors van der Schot - 2026\
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)\
+[readme](https://github.com/svanderschot/2d-materials#readme)
+
 ::::
 
 <!-- Link columns -->

@@ -9,8 +9,3 @@ project:
     - file: content/Chapter_4.md
 
     - title: Appendix
-      children:
-        - file: content/Template/Theory.md
-        - file: content/Template/Methods.md
-        - file: content/Template/Cheatsheet.md
-        - file: content/Template/math.md
