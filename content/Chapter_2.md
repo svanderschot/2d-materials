@@ -40,7 +40,7 @@ Geinspireerd door afbeelding uit [Foton H12](https://natuurkundeuitgelegd.nl/fot
 ## Het vullen van de band
 Elektronen nemen een beschikbare plek in in de band, met de laagst mogelijke energie. Volgens het **uitsluitingsprincipe van pauli** kunnen meerdere deeltjes zich niet in dezelfde kwantum toetstand bevinden. In dit geval betekent dit dat meerdere electronen niet op dezelfde plek in de energieband kunnen zitten. De elektronen 'vullen' de band dus langzaam op vanaf de plek met de minste energie.
 
-```{figure} figures/fig_band_vullen.png
+```{figure} figures/fig_band_vullen.svg
 :label: fig-geleider_band
 :width: 85%
 :align: left

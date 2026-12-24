@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="151.20705mm"
+   height="92.614616mm"
+   viewBox="0 0 151.20705 92.614616"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker2"
+       refX="0"
+       refY="0"
+       orient="auto"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1"
+         d="M 0,4 V -4"
+         id="path2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Stop"
+       refX="0"
+       refY="0"
+       orient="auto"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1"
+         d="M 0,4 V -4"
+         id="path23" />
+    </marker>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-12.944762,-93.566688)">
+    <rect
+       style="fill:#ffffff;stroke:#000000;stroke-width:0.25;stroke-dasharray:none"
+       id="rect6"
+       width="150.95705"
+       height="92.364616"
+       x="13.069761"
+       y="93.691689" />
+    <path
+       style="fill:#808080;stroke:#1a1a1a;stroke-width:1.23747;stroke-dasharray:none"
+       d="m 35.463456,101.78564 v 67.3166"
+       id="path11-7" />
+    <path
+       style="fill:#808080;stroke:#1a1a1a;stroke-width:1.83181;stroke-dasharray:none"
+       d="M 161.81611,168.54178 H 34.911415"
+       id="path11-3-8" />
+    <rect
+       style="fill:#999999;stroke:#1a1a1a;stroke-width:0.25;stroke-linecap:butt;stroke-dasharray:none"
+       id="rect25-3-8-0-1"
+       width="31.968061"
+       height="20.845997"
+       x="45.222099"
+       y="141.07599" />
+    <rect
+       style="fill:#f9f9f9;stroke:#1a1a1a;stroke-width:0.25;stroke-linecap:butt;stroke-dasharray:none"
+       id="rect25-3-8-0-1-7"
+       width="32.050789"
+       height="26.569098"
+       x="45.13937"
+       y="114.5069" />
+    <rect
+       style="fill:#999999;stroke:#1a1a1a;stroke-width:0.25;stroke-linecap:butt;stroke-dasharray:none"
+       id="rect25-3-8-0-1-7-3"
+       width="32.025978"
+       height="20.906469"
+       x="100.2659"
+       y="141.01552" />
+    <rect
+       style="fill:#f9f9f9;stroke:#1a1a1a;stroke-width:0.25;stroke-linecap:butt;stroke-dasharray:none"
+       id="rect25-3-8-0-1-7-3-9"
+       width="32.025978"
+       height="20.906469"
+       x="100.2659"
+       y="108.47591" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.42061px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;fill:#f9f9f9;stroke:#b3b3b3;stroke-width:1.49184;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0"
+       x="-159.90518"
+       y="26.694914"
+       id="text25-7"
+       transform="rotate(-90)"><tspan
+         id="tspan25-9"
+         style="font-size:8.42061px;fill:#1a1a1a;stroke:none;stroke-width:1.49184"
+         x="-159.90518"
+         y="26.694914">Energie (eV)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.42061px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;fill:#f9f9f9;stroke:#b3b3b3;stroke-width:1.49184;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0"
+       x="43.839413"
+       y="178.93533"
+       id="text25-7-8"><tspan
+         id="tspan25-9-3"
+         style="font-size:8.42061px;fill:#1a1a1a;stroke:none;stroke-width:1.49184"
+         x="43.839413"
+         y="178.93533">Grafeen</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;fill:#f9f9f9;stroke:#b3b3b3;stroke-width:1.49184;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0"
+       x="81.397324"
+       y="142.64162"
+       id="text25-7-8-9"><tspan
+         id="tspan25-9-3-3"
+         style="font-size:4.58611px;fill:#1a1a1a;stroke:none;stroke-width:1.49184"
+         x="81.397324"
+         y="142.64162">0 eV</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;fill:#f9f9f9;stroke:#b3b3b3;stroke-width:1.49184;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0"
+       x="134.94604"
+       y="136.63876"
+       id="text25-7-8-9-6"><tspan
+         id="tspan25-9-3-3-1"
+         style="font-size:4.58611px;fill:#1a1a1a;stroke:none;stroke-width:1.49184"
+         x="134.94604"
+         y="136.63876">5.5 eV</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.42061px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;fill:#f9f9f9;stroke:#b3b3b3;stroke-width:1.49184;stroke-linecap:butt;stroke-dasharray:none;stroke-dashoffset:0"
+       x="99.963341"
+       y="179.03812"
+       id="text25-7-8-2"><tspan
+         id="tspan25-9-3-7"
+         style="font-size:8.42061px;fill:#1a1a1a;stroke:none;stroke-width:1.49184"
+         x="99.963341"
+         y="179.03812">Diamant</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.25;stroke-dasharray:none;marker-start:url(#Stop);marker-end:url(#marker2)"
+       d="M 133.94605,141.01552 V 129.38237"
+       id="path1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.25;stroke-dasharray:none"
+       d="m 81.098499,141.05144 c -0.349481,-0.31918 -0.991967,-0.29338 -1.417189,0.0235 -0.425223,0.31688 -0.993008,0.36516 -1.323952,0"
+       id="path3" />
+  </g>
+</svg>

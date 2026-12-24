@@ -72,7 +72,13 @@ Hier hebben alle koolstof atomen 3 bidingen met andere atomen. In deze structuur
 ```
 
 ## Band gap diamant vs grafeen
-![alt text](rect4.svg)
+```{figure} figures/fig_band_dia_graf.svg
+:label: fig_band_dia_graf
+:width: 75%
+:align: left
+
+Tekst
+```
 
 
 ## Moiré patroon en 2 lagen grafeen 
