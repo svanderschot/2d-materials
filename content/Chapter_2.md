@@ -4,7 +4,7 @@ kernelspec:
   display_name: 'Python 3'
 ---
 (Chapter_2)=
-# Band gap & Toepassingen
+# Band Gap
 ## Bandenstructuur
 Elektronen in de buitenste schil van atomen gedragen zich vergelijkbaar als die rond waterstofatomen. Ze kunnen alleen specifieke niveaus van energie hebben. Zie [](#Energieniveaus). Wanneer je een aantal losse deeltjes bij elkaar hebt (bijvoorbeeld in een gas) ziet dat eruit zoals in [](#fig-banden-los-gezamelijk) (links). Zodra de atomen dicht bij elkaar komen, beïnvloeden de elektronen elkaar meer waardoor de energieniveaus veranderen. Als je ook nog heel veel atomen bij elkaar hebt zoals in een **metaalrooster**, verandert het energieschema in een **bandenstructuur**. Banden zijn gebieden waarin elk energieniveau mogelijk is.
 
@@ -37,8 +37,16 @@ Verschillende energieniveaus die elektronen rond een waterstofatoom kunnen hebbe
 Geinspireerd door afbeelding uit [Foton H12](https://natuurkundeuitgelegd.nl/foton.php) 
 ```
 
-## Het vullen van de band 
-uitsluitingsprincipe pauli 
+## Het vullen van de band
+Elektronen nemen een beschikbare plek in in de band, met de laagst mogelijke energie. Volgens het **uitsluitingsprincipe van pauli** kunnen meerdere deeltjes zich niet in dezelfde kwantum toetstand bevinden. In dit geval betekent dit dat meerdere electronen niet op dezelfde plek in de energieband kunnen zitten. De elektronen 'vullen' de band dus langzaam op vanaf de plek met de minste energie.
+
+```{figure} figures/fig_band_vullen.png
+:label: fig-geleider_band
+:width: 85%
+:align: left
+
+Het vullen van een energieband naarmate er meer elektronen beschikbaar zijn. De band wordt 'van onder naar boven' gevuld.
+```
 
 ## Geleider of isolator
 Je hebt waarschijnlijk geleerd dat electrische **isolatoren** slecht electriciteit geleiden omdat in die stoffen geen vrije elektronen zitten. Ook zijn metalen goede isolatoren omdat er juist wel vrije elektronen zijn als atomen in een metaalrooster zitten. Wat maakt het dat elektronen in een rooster soms vrij zijn en soms juist niet?
@@ -53,7 +61,7 @@ De bandenstructuur van een geleider, isolator en halfgeleider. Bij de geleider i
 
 ## Bonus: Koppeling werking transistor 
 
-# Examenvraag
+# Opdrachten
 ````{exercise}
 :label: ex_zonnepaneel
 **Zonnepanelen**\
@@ -108,5 +116,67 @@ Invullen geeft:
 $$ 1.10\cdot 1.6022\cdot 10^{-19}= \frac{6.626\cdot 10^{-34}\cdot 2.998 \cdot 10^8}{\lambda}$$
 
 Dit geeft als maximale golflengte $\lambda_{max} = 1.13 \cdot 10^{-6}$m
+
+```
+
+````{exercise}
+:label: ex_zonnebrand
+**Zonnebrand**\
+*afgeleid uit eindexamen vwo 2019, 1e tijdvak, opgave 17&18*
+
+Om veilig gedurende een langere tijd in de zon te kunnen liggen, kan men zonnebrandcrème op de huid smeren. In zonnebrandcrème zit een stof die fotonen met een bepaalde energie kan absorberen. Deze energie moet overeenkomen met een sprong in het energieniveauschema van de stof.`
+In figuur 7 staan twee typen energieniveauschema’s weergegeven. De linker figuur kent discrete niveaus. De rechterfiguur kent twee groepen met zeer veel energieniveaus dicht op elkaar met daartussen een sprong, de zogenaamde ‘band-gap’.
+
+```{figure} figures/ex_zonnebrand_fig7.png
+:label: fig_zonnebrand
+:width: 70%
+:align: left
+```
+
+Een stof met een band-gap is beter geschikt voor zonnebrandcrème dan een stof met een discreet energieniveauschema.\
+a) (2p) **Leg uit waarom**
+
+Voor een goede zonnebrandcrème gelden twee specificaties
+- De crème absorbeert het UV-B (330nm)
+- De crème absorbeert geen zichtbaar licht (vanaf 380 nm)
+
+In tabel 1 staan drie stoffen met een band-gap gegeven die in zonnebrandcrème verwerkt kunnen worden. De stoffen worden in de vorm van nanodeeltjes toegevoegd aan de crème. 
+
+|**Stof**|**Band-gap-energie (eV)**|
+|----------|----------|
+|galliumoxide |4,4|
+|titaandioxide|3,3|
+|zilveroxide|1,5|
+
+Slechts een van de stoffen in tabel 1 is geschikt als werkend bestanddeel
+in zonnebrandcrème
+
+b) (5p) **Voer de volgende opdrachten uit:**
+- Leg uit, onder andere met een berekening, welke stof dat is.
+- Leg uit waarom de andere twee stoffen niet geschikt zijn.
+
+````
+
+```{solution} ex_zonnebrand
+:class: dropdown
+
+a) *voorbeeld van een antwoord:*\
+Het is wenselijk dat er een hele range aan golflengtes wordt geabsorbeerd
+door de zonnebrandcrème. Een stof met een band-gap heeft veel meer
+mogelijkheden om straling te absorberen (en is daardoor dus beter geschikt
+als bestanddeel van zonnebrandcrème). 
+
+b) *voorbeeld van een antwoord:*
+- De stof moet golflengtes absorberen tot 330 nm (golflengte van uv-B),
+wat overeenkomt met een energie van 3,76 eV. Zichtbaar licht begint
+bij 380 nm, dus een energie van 3,26 eV, wat de stof niet mag
+absorberen.
+Iedere stof absorbeert energieën groter en gelijk aan de eigen band-gap
+energie. Deze moet dus groter zijn dan 3,26 eV en kleiner dan 3,76 eV.
+Alleen Titaandioxide voldoet.
+- Zilveroxide heeft een te kleine band-gap energie en absorbeert dus ook
+zichtbaar licht
+Galliumoxide heeft een te grote band-gap energie en absorbeert dus niet
+het gehele UV-B.
 
 ```

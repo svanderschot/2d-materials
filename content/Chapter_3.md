@@ -4,20 +4,19 @@ kernelspec:
   display_name: 'Python 3'
 ---
 # Kristal structuur 3D en 2D 
-## Inleiding
 Diamant en grafeen bestaan uit dezelfde koolstofatomen. Je zou daarom misschien verwachten dat ze even goed electriciteit kunnen geleiden. Dit is totaal niet zo. Pure diamant is een elektrische **insulator** terwijl grafeen een van de best mogelijke **geleiders** is. Hoe beinvloedt de kristal structuur de eigenschappen van stoffen en hoe kunnen onderzoekers dit verder aanpassen?
 
 :::{table} Soortelijke weerstand diamant en grafeen. Deze verschillen dus met meer dan 20 ordes van grootte, terwijl ze uit het dezelfde atomen bestaan.
 :name: tl_weerstand
-|  | soortelijke weerstand $\rho$ ($\Omega \cdot m$) |
+|  | soortelijke weerstand $\rho$|
 |----------|----------|
-| Diamant   | $\approx 10^{13}$   |
-| Grafeen  | $\approx 10^{-8}$   |
+| Diamant   | $\approx 10^{13} \Omega m$   |
+| Grafeen  | $\approx 10^{-8} \Omega m$  |
 :::
 
 
 ## Kristalstructuur van diamand
-Hieronder is een 
+Hieronder kan je de kristal structuur zien van diamant. Diamant bestaat uit koolstofatomen die zich in dit gekke rooster vormen. De lijnen tussen de atomen zijn covalente bindingen. *Je kan deze draaien door vast te houden en te slepen*
 
 ```{anywidget} widgets/diamond.mjs
 :label: widget-diamond
@@ -29,7 +28,7 @@ Hieronder is een
 ````{exercise}
 :label: ex_mc_diamant
 
-**Gebruik de (interactieve) afbeelding van koolstof atomen in diamant hierboven. Hoeveel verbindingen heeft een koolstof atomen hier (maximaal)**
+**Gebruik de (interactieve) afbeelding van koolstof atomen in diamant hierboven. Hoeveel covalente bindingen heeft een koolstof atomen hier (maximaal)**
 ```{anywidget} widgets/multiple-choice.mjs
 {
   "question": "",
@@ -71,6 +70,10 @@ Placeholder - Graphene structuur - By AlexanderAlUS - CC BY-SA
 :class: dropdown
 Hier hebben alle koolstof atomen 3 bidingen met andere atomen. In deze structuur is er dus per atoom één vrij elektron.
 ```
+
+## Band gap diamant vs grafeen
+![alt text](rect4.svg)
+
 
 ## Moiré patroon en 2 lagen grafeen 
 
